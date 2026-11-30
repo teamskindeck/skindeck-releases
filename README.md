@@ -1,68 +1,89 @@
-[README.md](https://github.com/user-attachments/files/35412076/README.md)
+<div align="center">
+
 # SkinDeck
 
-Animated backgrounds, candle colours and chart styling for TradingView on Windows.
+**Live skins, candle colours and chart styling for TradingView on Windows.**
 
-SkinDeck puts a moving scene, or your own picture or video, behind your TradingView candles. It can also recolour the candles to match, add glow and drifting sparks, and restyle the grid, crosshair and price line. When you turn skins off, TradingView goes back to exactly how it was.
+[**Download for Windows**](https://github.com/teamskindeck/skindeck-releases/releases/latest) · [Discord](https://discord.gg/UPsfZfYwf) · [Telegram @Skin_Deck](https://t.me/Skin_Deck)
 
-## Download
+</div>
 
-Get the latest **`SkinDeck Setup.exe`** from the [Releases page](../../releases/latest).
+SkinDeck runs next to TradingView and changes how your chart looks: animated scenes behind your candles, candle colours that match, glow and sparks, and a cleaner grid, crosshair and scales. Switch it off and TradingView goes back to exactly how it was.
 
-Already installed? SkinDeck checks for updates by itself and offers each new version.
+It never touches your TradingView account, orders or trades, and it doesn't collect anything about you.
 
 ## Features
 
-- **50 animated scenes:** 25 dark and 25 light, including space, nature, water, weather, neon and trading themes.
-- **Your own pictures and videos** behind the chart: PNG, JPG, GIF, MP4 and WebM (Pro).
-- **Candle colours:** your own colours, 40+ ready-made sets, colours matched to your skin, or candles that slowly shift colour.
+- **50 animated skins:** space, city, nature, weather, water, tech and calm scenes, dark and light.
+- **Your own pictures and videos** behind your candles (Pro): MP4, WebM, GIF, PNG and JPG.
+- **Drops:** new community skins added regularly, credited to the people who made them.
+- **Candle colours:** your own colours, ready-made sets, sets that match your skin, and colour-shifting candles.
 - **Glow and sparks:** a soft halo around each candle, and tiny lights drifting off the newest ones.
-- **Chart styling:** grid, crosshair, axes and price line in your skin's colours.
-- **Loadouts:** save a whole setup and switch to it in one click, or share it with a friend.
-- **Automation:** add skins whenever TradingView opens, start with Windows, and run quietly in the tray.
-- **Low memory mode** for computers with 8 GB of RAM or less.
+- **Look controls:** dim, blur, opacity, vividness, tint, black & white and motion speed.
+- **Chart styling:** grid, crosshair, price and time scales, last-price line and the symbol list.
+- **Readable drawings** (Pro): plain lines, boxes, text and risk/reward stay readable on any skin, and get their own colours back when skins are off.
+- **Watermark** (Pro): your name or brand on the chart.
+- **Saved setups:** save a full look, wear it in one click, and share it as a file.
+- **Capture:** save a picture of your chart with the skin and copy it to paste in a chat.
+- **Works everywhere you chart:** every chart tab and multi-chart layout, in TradingView Desktop or tradingview.com in Chrome, Edge, Brave or your default browser.
 
-## Requirements
+## Download and install
 
-- Windows 10 or 11
-- TradingView Desktop (from tradingview.com or the Microsoft Store), or TradingView in Chrome or Edge
+1. Go to [**Releases**](https://github.com/teamskindeck/skindeck-releases/releases/latest) and download **`SkinDeck Setup.exe`** under *Assets*.
+2. Close TradingView, then run the installer.
+3. If Windows says **"Windows protected your PC"**, click **More info**, then **Run anyway**. Windows shows this for new apps from small publishers.
+4. Open SkinDeck, click the **link button** (chain icon) and choose where to open TradingView.
+5. Pick a skin. It appears on your chart straight away.
 
-## Install
+**Needs:** Windows 10 or 11, 64-bit.
 
-1. Download `SkinDeck Setup.exe` from [Releases](../../releases/latest) and run it.
-2. If Windows shows **"Windows protected your PC"**, click **More info**, then **Run anyway**. Windows shows this for new apps from small publishers.
-3. Open SkinDeck, go to **Connect**, and click **Restart TradingView Desktop** (or Open in Chrome or Edge).
-4. When the status says **Live on 1 chart tab**, pick a scene on the **Skins** page.
+Browser or antivirus warnings? See **SkinDeck-Install-Help.pdf** on the release page. Full guide: **SkinDeck-User-Manual.pdf**.
 
-The full user guide (PDF) is attached to each release.
+> Only download SkinDeck from this page or from links we send on Discord or Telegram. Never run a SkinDeck file someone else sends you.
 
 ## Free and Pro
 
 | | Free | Pro |
 |---|---|---|
-| All 50 scenes, candle colours, glow, sparks, chart styling | ✓ | ✓ |
-| Scene and candle changes | 20 each, then a 24-hour wait | Unlimited |
+| Skins and themes | 20 changes, then a 24-hour wait | Unlimited |
+| Candle colour changes | 20 changes, then a 24-hour wait | Unlimited |
+| Look controls, glow, sparks, chart styling, setups | ✓ | ✓ |
+| Drops | 30-second previews, 3 a day per drop | Keep any drop |
 | Your own pictures and videos | | ✓ |
-| "Skinned with SkinDeck" badge on the chart | Shown | Removed |
+| Readable drawings and risk/reward | | ✓ |
+| Watermark | | ✓ |
 
-Pro plans: **$2.99 a month**, **$29 a year** or **$69 lifetime**.
+**Pro:** $3.99 a month · $39 a year · $59 once for lifetime.
 
-To buy Pro, message **Skin_Deck** on Telegram: [t.me/Skin_Deck](https://t.me/Skin_Deck) (or click **Buy on Telegram** in SkinDeck → Pro). Tell us the plan you want and you'll get your licence key there. Paste it into SkinDeck → **Pro** → **Have a key?** and click **Activate Pro**. Keys are checked on your computer, with no account or sign-in.
+**To buy,** message us on [Telegram @Skin_Deck](https://t.me/Skin_Deck). You'll get a key that starts with `SKD-`. In SkinDeck, open **Pro**, click **Paste**, then **Activate Pro**.
+
+## Updates
+
+SkinDeck checks this page every few hours and asks before downloading a new version. You can also click the update button in the app. Your settings, setups, pictures and Pro key stay when you update.
+
+After updating, close TradingView and open it again with SkinDeck's link button.
+
+## Drops
+
+Drops are new skins from the SkinDeck community: pictures, video loops and full setups. They appear in the app by themselves; no update needed.
+
+**Want your skin in Drops?** Post it in **#skin-requests** on our [Discord](https://discord.gg/UPsfZfYwf). Only share things you made or have the right to share. If we add it, it's credited to you.
+
+## Need help?
+
+| Problem | Fix |
+|---|---|
+| Status says "Not linked" | Close TradingView, then open it with SkinDeck's link button. |
+| Nothing changes after updating | Close TradingView and open it again with the link button. |
+| Skin hidden behind a solid colour | Look → Placement → **Over the chart**. |
+| Candle colours don't change | Settings → Tools → **Run check**. |
+
+Still stuck? Ask on [Discord](https://discord.gg/UPsfZfYwf) or [Telegram](https://t.me/Skin_Deck), and include Settings → Tools → **Copy connection report**.
 
 ## Privacy
 
-- SkinDeck runs on your computer. It doesn't collect, store or send your charts, trades, account details or files.
-- Your own pictures and videos stay on your computer.
-- SkinDeck only connects to this page: to check for updates (you can turn this off, and it always asks before downloading) and to read a list of blocked licence keys. Neither sends anything about you.
-
-## Support
-
-Message **Skin_Deck** on Telegram: [t.me/Skin_Deck](https://t.me/Skin_Deck). If TradingView won't link, include the report from SkinDeck → **Connect** → **Tools** → **Copy connection report**.
-
-## Licence
-
-SkinDeck is commercial software. You may use it under the [SkinDeck licence agreement](LICENSE.md). The source code isn't published.
+SkinDeck works on your computer. It doesn't collect or send personal data, your TradingView login, or anything about your trades. It goes online only to check for updates, load Drops, and check that a Pro key hasn't been blocked. Your own pictures and videos never leave your computer.
 
 ---
 
-SkinDeck isn't affiliated with, endorsed by or sponsored by TradingView. TradingView is a trademark of TradingView, Inc. SkinDeck only changes how charts look on your own computer and is not financial advice.
+<sub>SkinDeck is an independent app. It isn't made by, affiliated with or endorsed by TradingView. TradingView is a trademark of its owner.</sub>
