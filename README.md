@@ -4,7 +4,9 @@
 
 **Live skins, candle colours and chart styling for TradingView on Windows.**
 
-[**Download for Windows**](https://github.com/teamskindeck/skindeck-releases/releases/latest) · [Discord](https://discord.gg/UPsfZfYwf) · [Telegram @Skin_Deck](https://t.me/Skin_Deck)
+**Version 1.0.0 is out now 🚀**
+
+[**Download for Windows**](https://github.com/teamskindeck/skindeck-releases/releases/latest) · [User manual](https://github.com/teamskindeck/skindeck-releases/releases/latest) · [Discord](https://discord.gg/UPsfZfYwf) · [Telegram @Skin_Deck](https://t.me/Skin_Deck)
 
 </div>
 
@@ -37,7 +39,12 @@ It never touches your TradingView account, orders or trades, and it doesn't coll
 
 **Needs:** Windows 10 or 11, 64-bit.
 
-Browser or antivirus warnings? See **SkinDeck-Install-Help.pdf** on the release page. Full guide: **SkinDeck-User-Manual.pdf**.
+## Guides
+
+Both guides are under **Assets** on the [latest release](https://github.com/teamskindeck/skindeck-releases/releases/latest):
+
+- **SkinDeck-User-Manual.pdf:** every feature and how to use it.
+- **SkinDeck-Install-Help.pdf:** what to click for each browser, Windows and antivirus warning while downloading and installing.
 
 > Only download SkinDeck from this page or from links we send on Discord or Telegram. Never run a SkinDeck file someone else sends you.
 
@@ -55,7 +62,7 @@ Browser or antivirus warnings? See **SkinDeck-Install-Help.pdf** on the release 
 
 **Pro:** $3.99 a month · $39 a year · $59 once for lifetime.
 
-**To buy,** message us on [Telegram @Skin_Deck](https://t.me/Skin_Deck). You'll get a key that starts with `SKD-`. In SkinDeck, open **Pro**, click **Paste**, then **Activate Pro**.
+**To buy,** message us on [Telegram @Skin_Deck](https://t.me/Skin_Deck) or [join our Discord](https://discord.gg/UPsfZfYwf). You'll get a key that starts with `SKD-`. In SkinDeck, open **Pro**, click **Paste**, then **Activate Pro**.
 
 ## Updates
 
@@ -77,6 +84,7 @@ Drops are new skins from the SkinDeck community: pictures, video loops and full 
 | Nothing changes after updating | Close TradingView and open it again with the link button. |
 | Skin hidden behind a solid colour | Look → Placement → **Over the chart**. |
 | Candle colours don't change | Settings → Tools → **Run check**. |
+| Windows or antivirus blocks the installer | See **SkinDeck-Install-Help.pdf** on the release page. |
 
 Still stuck? Ask on [Discord](https://discord.gg/UPsfZfYwf) or [Telegram](https://t.me/Skin_Deck), and include Settings → Tools → **Copy connection report**.
 
